@@ -2,19 +2,9 @@ from __future__ import annotations
 
 from src.helpers.experiment_runner import ModelConfig, TrainingConfig, run_experiment
 
-
 # ---------------------------------------------------------------------------
 # Run name
 # ---------------------------------------------------------------------------
-
-# Change this to give the run a readable name in MLflow.
-# A timestamp is automatically added.
-#
-# Example:
-# RUN_NAME = "dropout_batchnorm_test"
-#
-# If empty or None, the run will be called:
-# unnamed_run_YYYYMMDD_HHMMSS
 
 RUN_NAME = "cnn_layer_experiment"
 

@@ -1,6 +1,0 @@
-artifact_location: file:///C:/MADS-ML-Alex/mlruns/356159383459856665
-creation_time: 1779725139278
-experiment_id: '356159383459856665'
-last_update_time: 1779725139278
-lifecycle_stage: active
-name: fashion_mnist_cnn_layer_experiments

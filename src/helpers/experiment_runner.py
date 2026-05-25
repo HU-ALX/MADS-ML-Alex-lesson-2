@@ -39,6 +39,7 @@ class ModelConfig:
     name: str
     conv_channels: list[int]
     dense_units: list[int]
+    pool_layers: list[bool]
     use_batchnorm: bool
     conv_dropout: float
     dense_dropout: float
@@ -90,6 +91,7 @@ class ExperimentResult:
     device_name: str
     is_gpu: bool
     run_seconds: float
+    pool_layers: str
 
 
 def set_seed(seed: int) -> None:
@@ -239,6 +241,7 @@ def run_single_model(
     model = CNNClassifier(
         conv_channels=config.conv_channels,
         dense_units=config.dense_units,
+        pool_layers=config.pool_layers,
         use_batchnorm=config.use_batchnorm,
         conv_dropout=config.conv_dropout,
         dense_dropout=config.dense_dropout,
@@ -287,6 +290,7 @@ def run_single_model(
         logger.info(f"Parameters: {parameter_count:,}")
         logger.info(describe_device(device_info))
         logger.info("=" * 90)
+        logger.info(f"Pooling layers: {config.pool_layers}")
 
         for epoch in range(1, training.epochs + 1):
             final_train_loss = train_one_epoch(
@@ -353,6 +357,7 @@ def run_single_model(
         device_name=device_info.name,
         is_gpu=device_info.is_gpu,
         run_seconds=run_seconds,
+        pool_layers=str(config.pool_layers),
     )
 
 

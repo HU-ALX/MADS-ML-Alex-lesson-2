@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/MADS-ML-Alex-lesson-2/mlruns/408320252863761606/75414f45bbfb4bf69b15fe5b9d2807ee/artifacts
+end_time: 1779740323919
+entry_point_name: ''
+experiment_id: '408320252863761606'
+lifecycle_stage: active
+run_id: 75414f45bbfb4bf69b15fe5b9d2807ee
+run_name: extreme_cnn_capacity_width_depth_20260525_220402__width_xxlarge_depth_10_dense512
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779740214987
+status: 3
+tags: []
+user_id: Alex

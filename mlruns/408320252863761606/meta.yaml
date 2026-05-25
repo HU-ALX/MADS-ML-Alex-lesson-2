@@ -1,0 +1,6 @@
+artifact_location: file:///C:/MADS-ML-Alex-lesson-2/mlruns/408320252863761606
+creation_time: 1779739442363
+experiment_id: '408320252863761606'
+last_update_time: 1779739442363
+lifecycle_stage: active
+name: fashion_mnist_extreme_cnn_capacity
