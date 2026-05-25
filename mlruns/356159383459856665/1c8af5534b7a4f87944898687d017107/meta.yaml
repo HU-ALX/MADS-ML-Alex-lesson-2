@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/MADS-ML-Alex/mlruns/356159383459856665/1c8af5534b7a4f87944898687d017107/artifacts
+end_time: 1779725171874
+entry_point_name: ''
+experiment_id: '356159383459856665'
+lifecycle_stage: active
+run_id: 1c8af5534b7a4f87944898687d017107
+run_name: conv_pool_depth_dense_size_20260525_180539__conv2_dense128
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1779725165098
+status: 3
+tags: []
+user_id: Alex
